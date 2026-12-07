@@ -400,7 +400,7 @@ to = "/en/organizations/ocergy/"
 
 [[redirects]]
 from = "/fr/equipe/regis-calcar/index.html"
-to = "/fr/personnes/regis-calcar/"
+to = "/fr/personnes/pierre-doliger/"
 
 [[redirects]]
 from = "/fr/alizee-frezel/index.html"
@@ -715,6 +715,10 @@ from = "/en/tennet/index.html"
 to = "/en/organizations/tennet/"
 
 [[redirects]]
+from = "/en/team/regis-calcar/index.html"
+to = "/en/team/pierre-doliger/"
+
+[[redirects]]
 from = "/en/agence-de-leau-rhone-mediterranee-corse/index.html"
 to = "/en/organizations/agence-de-leau-rhone-mediterranee-corse/"
 
@@ -748,7 +752,7 @@ to = "/en/files/2026/salmonetal2025-kmaepdf/"
 
 [[redirects]]
 from = "/fr/regis-calcar/index.html"
-to = "/fr/personnes/regis-calcar/"
+to = "/fr/personnes/pierre-doliger/"
 
 [[redirects]]
 from = "/fr/principle-power/index.html"
@@ -764,7 +768,7 @@ to = "/fr/organisations/la-mer-en-commun/"
 
 [[redirects]]
 from = "/en/regis-calcar/index.html"
-to = "/en/team/regis-calcar/"
+to = "/en/team/pierre-doliger/"
 
 [[redirects]]
 from = "/en/aarhus-havn/index.html"
@@ -1269,6 +1273,10 @@ to = "/fr/projets/2022-bruxelles/"
 [[redirects]]
 from = "/fr/equipe/categories/support/index.html"
 to = "/fr/personnes/categories/support/"
+
+[[redirects]]
+from = "/fr/personnes/regis-calcar/index.html"
+to = "/fr/personnes/pierre-doliger/"
 
 [[redirects]]
 from = "/fr/agenda/2026/salon-des-maires/index.html"
